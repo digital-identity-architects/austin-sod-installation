@@ -1,0 +1,23 @@
+{
+  "_note": "Business details used on every page. Edit here, then rebuild (python3 build.py). Values marked TODO are placeholders.",
+  "business_name": "Austin Sod Installation",
+  "domain": "https://austin-sod-installation.com",
+  "phone_display": "(512) 555-0142",
+  "phone_tel": "+15125550142",
+  "email": "info@austin-sod-installation.com",
+  "quote_to_email": "info@austin-sod-installation.com",
+  "street": "",
+  "city": "Austin",
+  "region": "TX",
+  "postal": "78701",
+  "hours": "Mon–Sat 7:00am – 6:00pm",
+  "hours_schema": ["Mo-Sa 07:00-18:00"],
+  "google_reviews_url": "",
+  "facebook_url": "",
+  "instagram_url": "",
+  "service_areas": [
+    "Austin", "Round Rock", "Cedar Park", "Leander", "Georgetown", "Pflugerville",
+    "Lakeway", "Bee Cave", "Dripping Springs", "Buda", "Kyle", "Hutto",
+    "Manor", "Westlake", "Liberty Hill", "Bastrop"
+  ]
+}

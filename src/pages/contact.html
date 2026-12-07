@@ -1,0 +1,85 @@
+---
+title: Free Sod Installation Quote | Austin, TX | {{business_name}}
+description: Request a free, no-obligation sod installation quote in Austin and Central Texas. Call {{phone_display}} or send us your project details.
+path: /contact/
+nav: contact
+---
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / Free Quote</p>
+    <span class="eyebrow">Free estimate</span>
+    <h1>Get your free sod quote</h1>
+    <p>Tell us a little about your yard. We'll reply within one business day to schedule a free on-site visit.</p>
+  </div>
+</section>
+
+<section class="section bg-sand" id="quote" style="scroll-margin-top:100px">
+  <div class="wrap split" style="align-items:start">
+    <div class="form-card reveal">
+      <h2>Request a quote</h2>
+      <p class="muted">Fields marked * are required.</p>
+      <div id="form-status" hidden role="status"></div>
+      <form class="form" action="/contact.php" method="post">
+        <div class="form-row">
+          <div><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="form-row">
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+          <div><label for="address">Property address or ZIP</label><input id="address" name="address" autocomplete="street-address"></div>
+        </div>
+        <div class="form-row">
+          <div><label for="service">Service</label>
+            <select id="service" name="service">
+              <option>Sod installation</option>
+              <option>Lawn replacement</option>
+              <option>New construction lawn</option>
+              <option>Soil prep / grading</option>
+              <option>Commercial / HOA</option>
+              <option>Sod delivery only</option>
+              <option>Patch &amp; repair</option>
+              <option>Not sure yet</option>
+            </select></div>
+          <div><label for="grass-pick">Grass type</label>
+            <select id="grass-pick" name="grass">
+              <option>Help me choose</option>
+              <option>St. Augustine</option>
+              <option>Bermuda</option>
+              <option>Zoysia</option>
+              <option>Buffalo</option>
+            </select></div>
+        </div>
+        <div><label for="size">Approximate lawn size</label>
+          <select id="size" name="size">
+            <option>Not sure</option>
+            <option>Under 1,000 sq ft</option>
+            <option>1,000–2,500 sq ft</option>
+            <option>2,500–5,000 sq ft</option>
+            <option>5,000–10,000 sq ft</option>
+            <option>10,000+ sq ft</option>
+          </select></div>
+        <div><label for="message">Tell us about your project *</label><textarea id="message" name="message" required placeholder="Front yard, back yard, shade from trees, old grass to remove, timeline…"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-accent btn-lg" type="submit">Send My Request</button>
+        <p class="form-note">Please include a phone number or email so we can reach you. We never share your information.</p>
+      </form>
+    </div>
+    <div class="reveal">
+      <h2>Prefer to talk?</h2>
+      <p class="muted">Call or text and we can usually give you a rough price over the phone if you know your approximate square footage.</p>
+      <ul class="checklist">
+        <li><b>Phone:</b> <a href="tel:{{phone_tel}}">{{phone_display}}</a></li>
+        <li><b>Email:</b> <a href="mailto:{{email}}">{{email}}</a></li>
+        <li><b>Hours:</b> {{hours}}</li>
+        <li><b>Area:</b> {{city}} and surrounding Central Texas</li>
+      </ul>
+      <img src="/assets/img/gallery-3.svg" alt="Pallets of fresh sod ready for installation" loading="lazy">
+      <h3 class="mt-2">What happens next?</h3>
+      <ol class="muted">
+        <li>We call or email to set a time for your free estimate.</li>
+        <li>We measure, check sun &amp; soil, and recommend a grass.</li>
+        <li>You get a written, itemized quote, usually the same day.</li>
+      </ol>
+    </div>
+  </div>
+</section>
